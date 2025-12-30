@@ -1,6 +1,5 @@
 {
-  "name": "@waldzellai/model-enhancement-servers",
-  "private": true,
+  "name": "@iflow-mcp/peragus-dev_model-enhancement-servers",
   "version": "0.1.2",
   "description": "Cognitive Enhancement MCP Servers",
   "license": "MIT",
